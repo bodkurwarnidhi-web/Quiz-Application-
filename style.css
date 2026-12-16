@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background-image: linear-gradient(to right,#16b5a7,#85e6fa);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main{
+    width: 40%;
+    height: 280px;
+    border-radius: 10px;
+    padding: 15px 20px;
+    background-color: #fff;
+}
+
+.subjectPanel{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.subjectPanel h3{
+    font-size: 2rem;
+    color: #084741;
+}
+
+.subjectPanel h4{
+    font-size: 1.2rem;
+    color: #504a4a;
+}
+
+.subjects{
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2,1fr);
+    gap: 20px;
+}
+
+.item{
+    padding: 5px 3px;
+    font-size: 1.3rem;
+    font-family: monospace;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #494545;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.item:hover{
+    background-color: #b8e6eb;
+    box-shadow: 0 0 5px #16b5a7;
+    cursor: pointer;
+}
+
+span{
+    display: none;
+    color: green;
+}
+
+button{
+    width: 50%;
+    padding: 5px;
+    margin-top: 20px;
+    font-size: 1rem;
+    background-color: #084741;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:active{
+    background-color: #16b5a7;
+}
+
+.selected{
+    background-color: #b8e6eb;
+    box-shadow: 0 0 5px #16b5a7;
+    color: black;
+}
